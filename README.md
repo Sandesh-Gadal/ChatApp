@@ -22,4 +22,6 @@ The project demonstrates how real-time communication works between multiple clie
 - **Express.js**
 - **HTML, CSS, JavaScript**
 
+---
 
+Built by [Sandesh Gadal](https://www.sandeshgadal.com.np), backend and IoT developer in Chitwan, Nepal.
